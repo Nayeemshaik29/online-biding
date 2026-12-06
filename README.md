@@ -1,5 +1,7 @@
 # Online Bidding 🔨
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Online Bidding banner"/></p>
+
 > An online auction ("bidding") project started with **Django** and SQLite.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
