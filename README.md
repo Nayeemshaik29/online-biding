@@ -1,37 +1,30 @@
-# Online Bidding 🔨
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/banner-light.svg">
+    <img src=".github/assets/banner-dark.svg" width="100%" alt="Online Bidding: a gavel strikes.">
+  </picture>
+</p>
 
-<p align="center"><img src="docs/banner.svg" width="100%" alt="Online Bidding banner"/></p>
+> **Status: data only.** The Django source code (apps, settings, templates) is not in this repository.
 
-> An online auction ("bidding") project started with **Django** and SQLite.
+What is here is the entry point and the SQLite databases of two Django projects: a product bidding app and a diet and food ordering app. The repository's old title was `Final_sarpam1`.
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![Status](https://img.shields.io/badge/status-early%20stage-F28C28)
+![Django](https://img.shields.io/badge/Django-C77DFF?logo=django&logoColor=1B1D26&labelColor=1B1D26)
+![SQLite](https://img.shields.io/badge/SQLite-1B1D26?logo=sqlite&logoColor=FFD166)
 
-## 🎯 Idea
+| File | What it is |
+|---|---|
+| `manage.py` | Django's command-line entry point. It points at a settings module named `fhs.settings`, which is not included. |
+| `db.sqlite3` | Tables for a diet app: users, food, diet, carts and cart items, plus Django's own tables |
+| `biding`, `Biding1` | Tables for a bidding app: users, products and product items, plus Django's own tables |
 
-Sellers list items, buyers place increasing bids, and the highest bid wins when the auction closes.
+## Things to know
 
-```mermaid
-flowchart LR
-    S["Seller lists item"] --> A["Auction open"]
-    B["Buyers place bids"] --> A
-    A --> W["Highest bid wins"]
-```
+- **The databases contain user accounts and session rows.** They are committed to a public repository. Remove the files and consider the accounts exposed: change any password that was reused elsewhere.
+- Without the apps and settings, `python manage.py runserver` cannot start.
 
-## 📦 Current state
+## Author
 
-The repo currently holds the Django project entry point (`manage.py`) and SQLite databases (`db.sqlite3`, `biding`, `Biding1`). Application code (models, views, templates) is yet to be committed.
-
-## 🚀 Run
-
-```bash
-pip install django
-python manage.py migrate
-python manage.py runserver
-```
-
----
-
-<p align="center">Built by <a href="https://github.com/Nayeemshaik29"><b>Shaik Nayeem Basha</b></a> · <a href="https://nayeem-shaik.vercel.app">Portfolio</a></p>
+**Shaik Nayeem Basha**, Associate Software Engineer.
+[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/Nayeemshaik29)
